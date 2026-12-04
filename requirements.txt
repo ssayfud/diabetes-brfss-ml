@@ -6,7 +6,7 @@ numpy==2.5.3
 scikit-learn==1.9.1
 
 # App only
-streamlit==1.68.0
+streamlit==1.58.0
 altair==6.3.0
 
 # Notebook only
