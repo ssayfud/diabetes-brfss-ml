@@ -1,6 +1,6 @@
 # Predicting Self-Reported Diabetes Among U.S. Adults (CDC BRFSS 2025)
 
-End-to-end machine learning project for **6COSC017C Machine Learning and Data Analytics** (Student ID 00018760).
+End-to-end machine learning project for **6COSC034C-Machine Learning** (Student ID 00018760).
 It predicts whether a U.S. adult reports having diabetes from demographic, socioeconomic, lifestyle and
 health-related survey answers.
 
@@ -58,8 +58,7 @@ pip install -r requirements.txt
 jupyter lab diabetes_brfss.ipynb
 ```
 
-Run all cells. The last section exports the cleaned dataset to `app/data/brfss_2025_clean.csv.gz`,
-which the app uses.
+Run all cells.
 
 ## Run the app
 
