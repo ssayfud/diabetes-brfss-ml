@@ -4,7 +4,7 @@ End-to-end machine learning project for **6COSC017C Machine Learning and Data An
 It predicts whether a U.S. adult reports having diabetes from demographic, socioeconomic, lifestyle and
 health-related survey answers.
 
-**Live app:** <!-- paste your Streamlit Community Cloud link here -->
+**Live app:** <!-- https://diabetes-brfss-ml.streamlit.app -->
 
 ## Results
 
