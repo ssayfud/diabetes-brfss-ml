@@ -1,0 +1,7 @@
+[theme]
+primaryColor = "#c0392b"
+base = "light"
+
+[server]
+headless = true
+address = "0.0.0.0"
